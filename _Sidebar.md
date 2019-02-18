@@ -3,7 +3,7 @@
 * [图片规范](https://github.com/wangbo201308/code-guide/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
 * [CSS规范](https://github.com/wangbo201308/code-guide/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
 * [JavaScript规范](https://github.com/wangbo201308/code-guide/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
-  * [语言规范](https://github.com/wangbo201308/code-guide/blob/master/JavaScript/language.md)
+  * [语言规范](https://github.com/wangbo201308/code-guide/wiki/JavaScript%E8%AF%AD%E8%A8%80%E8%A7%84%E8%8C%83)
   * [代码规范](https://github.com/wangbo201308/code-guide/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
 * [命名规范](https://github.com/wangbo201308/code-guide/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
   * [目录命名](https://github.com/wangbo201308/code-guide/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
